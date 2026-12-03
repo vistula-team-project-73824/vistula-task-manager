@@ -3,16 +3,16 @@
 Task Manager web app – **Practical Assignment 1**, Team Project (IT), Vistula University.
 
 **Author (student ID):** 73824
-**GitHub:** Kamronjon73824
+**GitHub:** vistula-team-project-73824
 
 ## Live links
 
 | What | URL |
 |------|-----|
-| App | https://kamronjon73824.github.io/vistula-task-manager/ |
-| Contribution page | https://kamronjon73824.github.io/vistula-task-manager/contribution.html |
-| Contribution JSON | https://kamronjon73824.github.io/vistula-task-manager/contribution.json |
-| Source code | https://github.com/Kamronjon73824/vistula-task-manager |
+| App | https://vistula-team-project-73824.github.io/vistula-task-manager/ |
+| Contribution page | https://vistula-team-project-73824.github.io/vistula-task-manager/contribution.html |
+| Contribution JSON | https://vistula-team-project-73824.github.io/vistula-task-manager/contribution.json |
+| Source code | https://github.com/vistula-team-project-73824/vistula-task-manager |
 
 ## About the app
 
