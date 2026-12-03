@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="logo">🗂️</span>
+        <div>
+          <h1>Task Manager</h1>
+          <small>Student: <span id="student-id">73824</span></small>
+        </div>
+      </div>
+      <nav>
+        <a id="contribution-link" href="contribution.html">👋 Contributor page</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel form-panel">
+      <h2 id="form-heading">✏️ New task</h2>
+      <form id="task-form" autocomplete="off">
+        <label for="task-title">Title</label>
+        <input type="text" id="task-title" maxlength="200" placeholder="e.g. Finish the lab" required>
+
+        <label for="task-description">Description</label>
+        <textarea id="task-description" rows="4" placeholder="Any notes…"></textarea>
+
+        <div class="row">
+          <button type="submit" id="task-submit">Create</button>
+          <button type="button" id="cancel-edit" class="ghost" hidden>Cancel</button>
+        </div>
+      </form>
+      <p id="status-message" aria-live="polite"></p>
+      <p class="handnote">Small steps every day! ☀️</p>
+    </section>
+
+    <section class="panel">
+      <div class="list-header">
+        <h2>📌 My board <span id="task-counter" class="counter">0</span></h2>
+        <div class="filters">
+          <button type="button" class="filter active" data-filter="all">All</button>
+          <button type="button" class="filter" data-filter="open">Open</button>
+          <button type="button" class="filter" data-filter="done">Done</button>
+        </div>
+      </div>
+      <ul id="task-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
