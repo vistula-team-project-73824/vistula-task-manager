@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Contribution</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; }
+    button { padding: 8px 14px; font: inherit; cursor: pointer; }
+    #contributor-student-id { font-weight: bold; }
+    .error { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <h1>Team Contribution</h1>
+
+  <button type="button" id="load-contributor">Show Contributor</button>
+
+  <p>Contributor Student ID: <span id="contributor-student-id"></span></p>
+
+  <p><a href="index.html">Back to Task Manager</a></p>
+
+  <script>
+    document.getElementById("load-contributor").addEventListener("click", async () => {
+      const output = document.getElementById("contributor-student-id");
+      try {
+        const response = await fetch("contribution.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        const data = await response.json();
+        output.textContent = data.contributorStudentId;
+        output.classList.remove("error");
+      } catch (error) {
+        output.textContent = "Could not load contribution.json (" + error.message + ")";
+        output.classList.add("error");
+      }
+    });
+  </script>
+</body>
+</html>
